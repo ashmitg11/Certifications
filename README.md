@@ -14,6 +14,9 @@ This repository contains my certifications related to Data Analytics, Business A
 - Tata Data Visualisation Certificate
 - UDEMY Data Visualisation and Warehousing Certificate
 
+### SQL & Database Certifications
+- Simplilearn SQL Certification
+
 ### AI & Digital Skills
 - Google A.I Badge
 - Google Digital Marketing Certification
